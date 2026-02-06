@@ -1,0 +1,107 @@
+class-> is a container which is used to variable and functions together
+
+object-> is an instance of class
+---------------------------------------------------------------------------------------------
+class abc:
+
+    def display(self):
+        print("hello")
+
+a=abc()     #object of class abc
+a.display()
+---------------------------------------------------------------------------------------------
+class abc:
+
+    i=None
+
+    def input(self):
+        abc.i=input("enter any number")
+
+    def display(self):
+        print("i=",abc.i)
+
+a=abc()
+a.input()
+a.display()
+
+---------------------------------------------------------------------------------------------
+class abc:
+
+    def input(self):
+        self.i=input("enter any number")
+
+    def display(self):
+        print("i=",self.i)
+
+a=abc()
+a.input()
+a.display()
+----------------------------------------------------------------------------------------------
+#program of to addition of two numbers using class and object
+---------------------------------------------------------------------------------------------
+class abc:
+
+    def input(self):
+        self.i=int(input("enter any number"))
+        self.j=int(input("enter any number"))
+
+    def display(self):
+        print("sum=",self.i+self.j)
+
+a=abc()
+a.input()
+a.display()
+--------------------------------------------------------------------------------------------
+#program of to find out greatest among three number using class and object
+
+class abc:
+
+    def input(self):
+        self.a=int(input("Enter First Number:"))
+        self.b=int(input("Enter Second Number:"))
+        self.c=int(input("Enter Third Number:"))
+
+
+    def display(self):
+
+        if self.a>=self.b and self.a>=self.c:
+            print(self.a,"a is the greatest among this number:")
+        elif self.b>=self.a and self.b>=self.c:
+            print(self.b,"b is the greatest among this number:")
+        else:
+            print(self.c,"c is the greatest among this number:")
+
+
+j=abc()
+j.input()
+j.display()
+
+---------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------
+#program of to create a student class
+		having rollno,name,totalmarks
+		create a input() function to take input of rollno,name,totalmarks
+		create a display() to print rollno,name,totalmarks
+
+class abc:
+
+    def input(self):
+        self.Name=input("Enter Name of the student:")
+        self.Rollno=input("Enter student Roll no:")
+        self.Totalmarks=input("Enter students total marks:")
+
+
+    def display(self):
+
+        print("--- Student Details ---")
+        print("Roll Number :", (self.Rollno))
+        print("Name        :", (self.Name))
+        print("Total Marks :", (self.Totalmarks))
+
+
+j=abc()
+j.input()
+j.display()
+----------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------
